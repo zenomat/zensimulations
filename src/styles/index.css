@@ -1,0 +1,7 @@
+/* Hallmark · shape: drawing set, a numbered sheet per section with a title block · genre: modern-minimal · theme: custom · job: hire · idea: "Each page reads like a sheet from an engineering drawing set, with the real application as the evidence." · vibe: "quiet, exact, Scandinavian, instrument-grade"
+ * paper: oklch(98.4% 0.004 235) · accent: oklch(46% 0.1 245) · display: Onest · body: Onest · hero: headline and lede on the margin line, the real plant overview below as a full-width sheet with numbered callouts · nav: wordmark left, four links right, theme switch, hairline · footer: title block with name, scope note, links · imagery: the product (real screenshots) · signature: the real plant overview shown full width with numbered callouts · copy: verbatim
+ * axes: light/grotesk-sans/chromatic-blue · posture: calm, restrained accent on rules and focus · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the ATC preview has no real material, kept it a labelled plain panel instead of drawing a fake radar */
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./site.css";

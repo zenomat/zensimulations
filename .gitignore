@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+tools/capture/node_modules/
+.hallmark/
+.claude/
+*.log
+
+# Unredacted capture with real radio frequencies: keep local, never commit
+assets/screenshots/atc-original/atc-radio.png
+# QA output and secrets
+tools/capture/qa-output/
+.env
+.env.*
+*.pem
+*.key
